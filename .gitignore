@@ -1,0 +1,15 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Java build
+target/
+bin/
+
+# Server
+*.war
+
+# OS
+.DS_Store
+Thumbs.db
